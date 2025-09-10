@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(24, 24, 24);
+    font-family: "Poppins", sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    color: white;
+}
+
+nav{
+    display : flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    align-items: center;
+    height: 15vh;
+    background-color: rgba(106, 106, 106, 0.579);
+}
+
+#navbar{
+    list-style: none;
+    display: flex;
+}
+
+#navbar li{
+    letter-spacing: 3px;
+    margin-left: 36px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 85vh;
+    text-align: center;
+    min-height: 130vh;
+}
+
+.produtos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.btn{
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: rgb(200, 200, 200);
+}
+
+.btn:active{
+    transform: scale(0.95);
+}
+
+.card{
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+    background-color: rgba(128, 128, 128, 0.463);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    background-color: rgba(128, 128, 128, 0.7);
+    box-shadow: 0 4px 8px rgb(0, 0, 0);
+}
+
+.card img{
+    width: 280px;
+    height: auto;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.card #btncard{
+    margin-top: 10px;
+    border-radius: 20px;
+    width: 280px;
+    height: 200px;
+    border: none;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background-color: rgb(200, 200, 200);
+}
+
+.card h2{
+    background-color: transparent;
+}
+
+.card p{
+    background-color: transparent;
+    margin-bottom: 10px;
+}
+
+footer{
+    text-align: left;
+    padding: 10px 0;
+    background-color: rgba(106, 106, 106, 0.293);
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 18px;
+    margin-left: 20px;
+}
